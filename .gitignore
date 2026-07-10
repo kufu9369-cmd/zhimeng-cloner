@@ -1,0 +1,50 @@
+launch.json
+.venv/
+__pycache__
+voxcpm.egg-info
+.DS_Store
+./pretrained_models/
+app_local.py
+
+# 模型文件（太大，通过 HuggingFace 自动下载）
+models/
+
+# 输出和日志
+output/
+*.log
+crash_log.txt
+
+# Python 编译缓存
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# 备份和临时文件
+*.bak
+*.tmp
+1
+None
+dict
+str
+debug_launch.py
+app_old.py
+lora_ft_webui.py
+
+# 依赖锁定
+uv.lock
+.env
+.venv/
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
